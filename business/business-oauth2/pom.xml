@@ -120,6 +120,17 @@
         </dependency>
 
 
+
+        <!-- Project Begin-->
+        <dependency>
+            <groupId>space.oldtaoge.ossc.server</groupId>
+            <artifactId>provider-ums-client-service</artifactId>
+            <version>${project.parent.version}</version>
+        </dependency>
+
+        <!-- Project End-->
+
+
     </dependencies>
 
     <build>
