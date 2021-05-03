@@ -14,6 +14,11 @@
     <version>0.0.1-SNAPSHOT</version>
     <packaging>pom</packaging>
 
+    <modules>
+        <module>business-oauth2</module>
+        <module>business-ums-client</module>
+    </modules>
+
     <properties>
         <java.version>11</java.version>
         <maven.compiler.source>${java.version}</maven.compiler.source>
@@ -47,8 +52,6 @@
         <!-- Projects End -->
     </dependencies>
 
-    <modules>
-        <module>business-oauth2</module>
-    </modules>
+
     
 </project>
