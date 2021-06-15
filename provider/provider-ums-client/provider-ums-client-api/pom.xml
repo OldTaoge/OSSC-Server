@@ -14,12 +14,6 @@
     <version>0.0.1-SNAPSHOT</version>
     <packaging>jar</packaging>
 
-    <licenses>
-        <license>
-            <url>https://raw.githubusercontent.com/OldTaoge/OSSC-Server/main/LICENSE</url>
-        </license>
-    </licenses>
-
     <developers>
         <developer>
             <id>oldtaoge</id>
@@ -28,22 +22,5 @@
         </developer>
     </developers>
 
-    <dependencies>
-        <dependency>
-            <groupId>org.projectlombok</groupId>
-            <artifactId>lombok</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>com.fasterxml.jackson.core</groupId>
-            <artifactId>jackson-databind</artifactId>
-            <scope>provided</scope>
-        </dependency>
-        <!-- DataSource Begin -->
-        <dependency>
-            <groupId>com.baomidou</groupId>
-            <artifactId>mybatis-plus-extension</artifactId>
-        </dependency>
-        <!-- DataSource End -->
 
-    </dependencies>
 </project>
