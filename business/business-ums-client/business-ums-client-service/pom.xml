@@ -5,7 +5,7 @@
 
     <parent>
         <groupId>space.oldtaoge.ossc.server</groupId>
-        <artifactId>business</artifactId>
+        <artifactId>business-ums-client</artifactId>
         <version>0.0.1-SNAPSHOT</version>
     </parent>
 
@@ -20,20 +20,6 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
     </properties>
-
-    <licenses>
-        <license>
-            <url>https://raw.githubusercontent.com/OldTaoge/OSSC-Server/main/LICENSE</url>
-        </license>
-    </licenses>
-
-    <developers>
-        <developer>
-            <id>oldtaoge</id>
-            <name>OldTaoge</name>
-            <email>admin@oldtaoge.space</email>
-        </developer>
-    </developers>
 
     <dependencies>
         <!-- Spring Boot Begin -->
@@ -112,7 +98,7 @@
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
                 <configuration>
-                    <mainClass>space.oldtaoge.ossc.server.business.oauth2.BusinessOUmsClientServiceApplication</mainClass>
+                    <mainClass>space.oldtaoge.ossc.server.business.ums.client.BusinessOUmsClientServiceApplication</mainClass>
                 </configuration>
             </plugin>
         </plugins>

@@ -4,6 +4,8 @@ import space.oldtaoge.ossc.server.commons.AbstractBaseDomain;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
 
+import java.sql.Timestamp;
+
 /**
  * <p>
  * 
@@ -29,4 +31,8 @@ public class CmsConfig extends AbstractBaseDomain {
     private String content;
 
 
+    /**
+     * 最后修改
+     */
+    private Timestamp lastModify;
 }
